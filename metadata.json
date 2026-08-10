@@ -1,0 +1,6 @@
+{
+  "name": "Dream Haven Mattresses",
+  "description": "Modern, minimalist mattress and bedding store featuring a sleep preference quiz, product comparison tool, filterable catalog, customer reviews, and fast checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
